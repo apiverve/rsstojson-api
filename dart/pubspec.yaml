@@ -1,6 +1,6 @@
 name: apiverve_rsstojson
 description: "RSS to JSON converts any RSS feed URL into structured JSON in real time. Each response returns the source domain, article counts, headlines, publication dates, summaries, and direct article links."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/rsstojson?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/rsstojson-api/tree/main/dart
 
